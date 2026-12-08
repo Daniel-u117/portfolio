@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="594" viewBox="0 0 1100 594" role="img" aria-labelledby="title desc">
+<title id="title">Ergonomic Leverless Controller</title>
+<desc id="desc">Mind map of eight design branches, with seven concepts on each branch.</desc>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #203740; }
+.lc-title { font-size: 25px; font-weight: 700; }
+.lc-head { font-size: 18px; font-weight: 700; }
+.lc-body { font-size: 15px; }
+.lc-key { font-size: 13px; fill: #415961; }
+.lc-tag { font-size: 12px; fill: #17645e; font-weight: 700; letter-spacing: 1px; }
+</style>
+<rect width="1100" height="594" fill="#fcfdfb"/>
+<path d="M146 233 V257 H954 V233 M415 233 V257 M685 233 V257 M550 257 V273 M550 321 V337 M146 361 V337 H954 V361 M415 337 V361 M685 337 V361" fill="none" stroke="#809b9c" stroke-width="2"/>
+<rect x="322" y="273" width="456" height="48" rx="7" fill="#e1f1ec" stroke="#26766d" stroke-width="2"/>
+<text class="lc-title" x="376" y="304">Ergonomic Leverless Controller</text>
+<rect x="18" y="10" width="256" height="222" rx="7" fill="#ffffff" stroke="#b7c6c6" stroke-width="1"/>
+<text class="lc-head" x="32" y="39">Fit &amp; geometry</text>
+<path d="M32 50 h228" fill="none" stroke="#d2dede" stroke-width="1"/>
+<path d="M37 69 v144" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<path d="M37 69 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="74">Compact plate</text>
+<path d="M37 93 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="98">Wide plate</text>
+<path d="M37 117 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="122">Cluster yaw</text>
+<path d="M37 141 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="146">Palm height</text>
+<path d="M37 165 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="170">Palm slope</text>
+<path d="M37 189 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="194">Thumb offset</text>
+<path d="M37 213 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="218">Little-finger offset</text>
+<rect x="287.5" y="10" width="256" height="222" rx="7" fill="#ffffff" stroke="#b7c6c6" stroke-width="1"/>
+<text class="lc-head" x="301.5" y="39">Finger reach</text>
+<path d="M301.5 50 h228" fill="none" stroke="#d2dede" stroke-width="1"/>
+<path d="M306.5 69 v144" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<path d="M306.5 69 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="74">Thumb arc</text>
+<path d="M306.5 93 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="98">Pinky wing</text>
+<path d="M306.5 117 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="122">Index auxiliary</text>
+<path d="M306.5 141 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="146">Reduced pinky load</text>
+<path d="M306.5 165 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="170">Offset button rows</text>
+<path d="M306.5 189 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="194">Thumb saddle</text>
+<path d="M306.5 213 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="218">Finger reach template</text>
+<rect x="557" y="10" width="256" height="222" rx="7" fill="#ffffff" stroke="#b7c6c6" stroke-width="1"/>
+<text class="lc-head" x="571" y="39">Hand support</text>
+<path d="M571 50 h228" fill="none" stroke="#d2dede" stroke-width="1"/>
+<path d="M576 69 v144" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<path d="M576 69 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="74">No-support insert</text>
+<path d="M576 93 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="98">Clip-on palm pads</text>
+<path d="M576 117 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="122">Stackable shims</text>
+<path d="M576 141 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="146">Soft top surface</text>
+<path d="M576 165 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="170">Rounded front edge</text>
+<path d="M576 189 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="194">Split palm pads</text>
+<path d="M576 213 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="218">Wipe-clean skin</text>
+<rect x="826.5" y="10" width="256" height="222" rx="7" fill="#ffffff" stroke="#b7c6c6" stroke-width="1"/>
+<text class="lc-head" x="840.5" y="39">Input accuracy</text>
+<path d="M840.5 50 h228" fill="none" stroke="#d2dede" stroke-width="1"/>
+<path d="M845.5 69 v144" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<path d="M845.5 69 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="74">Guarded auxiliary</text>
+<path d="M845.5 93 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="98">Recessed caps</text>
+<path d="M845.5 117 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="122">Tactile home markers</text>
+<path d="M845.5 141 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="146">Distinct cap textures</text>
+<path d="M845.5 165 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="170">Familiar mapping</text>
+<path d="M845.5 189 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="194">Blanking plugs</text>
+<path d="M845.5 213 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="218">Keyed connectors</text>
+<rect x="18" y="361" width="256" height="222" rx="7" fill="#ffffff" stroke="#b7c6c6" stroke-width="1"/>
+<text class="lc-head" x="32" y="390">Speed &amp; feel</text>
+<path d="M32 401 h228" fill="none" stroke="#d2dede" stroke-width="1"/>
+<path d="M37 420 v144" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<path d="M37 420 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="425">Short travel</text>
+<path d="M37 444 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="449">Consistent switch force</text>
+<path d="M37 468 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="473">Stable top plate</text>
+<path d="M37 492 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="497">Thumb roll path</text>
+<path d="M37 516 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="521">Familiar action spacing</text>
+<path d="M37 540 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="545">Low-drag caps</text>
+<path d="M37 564 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="53" y="569">Direct wired input</text>
+<rect x="287.5" y="361" width="256" height="222" rx="7" fill="#ffffff" stroke="#b7c6c6" stroke-width="1"/>
+<text class="lc-head" x="301.5" y="390">Adjust &amp; lock</text>
+<path d="M301.5 401 h228" fill="none" stroke="#d2dede" stroke-width="1"/>
+<path d="M306.5 420 v144" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<path d="M306.5 420 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="425">Indexed pivot</text>
+<path d="M306.5 444 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="449">Sliding dovetail</text>
+<path d="M306.5 468 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="473">Clear position marks</text>
+<path d="M306.5 492 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="497">Hard stops</text>
+<path d="M306.5 516 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="521">Captive fasteners</text>
+<path d="M306.5 540 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="545">Support detents</text>
+<path d="M306.5 564 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="322.5" y="569">Equal-radius anchor</text>
+<rect x="557" y="361" width="256" height="222" rx="7" fill="#ffffff" stroke="#b7c6c6" stroke-width="1"/>
+<text class="lc-head" x="571" y="390">Build &amp; service</text>
+<path d="M571 401 h228" fill="none" stroke="#d2dede" stroke-width="1"/>
+<path d="M576 420 v144" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<path d="M576 420 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="425">Printed upper shell</text>
+<path d="M576 444 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="449">Laser-cut trial deck</text>
+<path d="M576 468 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="473">Shared lower base</text>
+<path d="M576 492 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="497">Replaceable switches</text>
+<path d="M576 516 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="521">Strain-relieved USB</text>
+<path d="M576 540 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="545">Labeled wiring loom</text>
+<path d="M576 564 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="592" y="569">Ribbed plate underside</text>
+<rect x="826.5" y="361" width="256" height="222" rx="7" fill="#ffffff" stroke="#b7c6c6" stroke-width="1"/>
+<text class="lc-head" x="840.5" y="390">Fit &amp; test</text>
+<path d="M840.5 401 h228" fill="none" stroke="#d2dede" stroke-width="1"/>
+<path d="M845.5 420 v144" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<path d="M845.5 420 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="425">Overlay baseline layout</text>
+<path d="M845.5 444 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="449">Measure wrist angle</text>
+<path d="M845.5 468 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="473">Time correct sequences</text>
+<path d="M845.5 492 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="497">Count error trials</text>
+<path d="M845.5 516 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="521">Vary hand sizes</text>
+<path d="M845.5 540 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="545">Compare desk and lap</text>
+<path d="M845.5 564 h9" fill="none" stroke="#9eb7b4" stroke-width="1"/>
+<text class="lc-body" x="861.5" y="569">Record comfort rating</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" role="img" aria-labelledby="title desc">
+<title id="title">Functional model before redesign</title>
+<desc id="desc">Baseline functional paths from hand posture, finger effort, selection timing and USB power to a digital command and energy losses.</desc>
+<style>
+text { font-family: Arial, Helvetica, sans-serif; fill: #203740; }
+.lc-title { font-size: 25px; font-weight: 700; }
+.lc-head { font-size: 18px; font-weight: 700; }
+.lc-body { font-size: 15px; }
+.lc-key { font-size: 13px; fill: #415961; }
+.lc-tag { font-size: 12px; fill: #17645e; font-weight: 700; letter-spacing: 1px; }
+</style>
+<defs>
+<marker id="material" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1d2326"/></marker>
+<marker id="mechanical" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#11665f"/></marker>
+<marker id="electrical" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#a6531c"/></marker>
+<marker id="signal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#486780"/></marker>
+</defs>
+<rect width="1100" height="480" fill="#fcfdfb"/>
+<text class="lc-title" x="26" y="34">Baseline 8BitDo All-Button Arcade Controller</text>
+<text class="lc-body" x="27" y="58">Before redesign  /  fixed plate and switch matrix</text>
+<path d="M26 72 H1072" fill="none" stroke="#c5d1d1" stroke-width="1"/>
+<text class="lc-head" x="28" y="152">Hand &amp; forearm</text>
+<text class="lc-head" x="28" y="173">posture</text>
+<path d="M28 192 H186" fill="none" stroke="#1d2326" stroke-width="2" marker-end="url(#material)"/>
+<text class="lc-key" x="721" y="96">Finger press force</text>
+<path d="M836 92 H854 V110" fill="none" stroke="#11665f" stroke-width="3.6" marker-end="url(#mechanical)"/>
+<text class="lc-key" x="899" y="96">Button selection &amp; timing</text>
+<path d="M1057 99 V110" fill="none" stroke="#486780" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#signal)"/>
+<path d="M452 193 H487" fill="none" stroke="#1d2326" stroke-width="2" marker-end="url(#material)"/>
+<path d="M745 193 H780" fill="none" stroke="#1d2326" stroke-width="2" marker-end="url(#material)"/>
+<rect x="188" y="112" width="264" height="126" rx="7" fill="#fcf3e7" stroke="#b9763c" stroke-width="1.8"/>
+<text class="lc-tag" x="201" y="132">FIXED GEOMETRY</text>
+<text class="lc-head" x="201" y="159">Support &amp; position hands</text>
+<text class="lc-body" x="201" y="182">Flat plate forces ulnar deviation.</text>
+<text class="lc-body" x="201" y="200">Bottom-row reach lifts the palm.</text>
+<rect x="489" y="112" width="256" height="126" rx="7" fill="#f5f7f8" stroke="#9dadb3" stroke-width="1"/>
+<text class="lc-tag" x="502" y="132">FIXED REACH</text>
+<text class="lc-head" x="502" y="159">Guide finger to switch</text>
+<text class="lc-body" x="502" y="182">Switch centers fix the reach.</text>
+<text class="lc-body" x="502" y="200">Right little finger covers</text>
+<text class="lc-body" x="502" y="218">two buttons.</text>
+<rect x="782" y="112" width="281" height="126" rx="7" fill="#f5f7f8" stroke="#9dadb3" stroke-width="1"/>
+<text class="lc-tag" x="795" y="132">SWITCH</text>
+<text class="lc-head" x="795" y="159">Convert mechanical press</text>
+<text class="lc-body" x="795" y="182">Finger travel closes electrical</text>
+<text class="lc-body" x="795" y="200">contacts at the selected switch.</text>
+<path d="M921 238 V290" fill="none" stroke="#486780" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#signal)"/>
+<text class="lc-key" x="933" y="274">Switch closure</text>
+<text class="lc-key" x="603" y="275">USB 5 V power</text>
+<path d="M703 270 H814 V290" fill="none" stroke="#a6531c" stroke-width="3.6" marker-end="url(#electrical)"/>
+<rect x="782" y="292" width="281" height="77" rx="7" fill="#f5f7f8" stroke="#9dadb3" stroke-width="1"/>
+<text class="lc-tag" x="795" y="312">FIXED LOGIC</text>
+<text class="lc-head" x="795" y="339">Poll fixed switch matrix</text>
+<text class="lc-body" x="795" y="362">Encode digital HID state.</text>
+<path d="M781 334 H747" fill="none" stroke="#486780" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#signal)"/>
+<rect x="489" y="292" width="256" height="77" rx="7" fill="#f5f7f8" stroke="#9dadb3" stroke-width="1"/>
+<text class="lc-tag" x="502" y="312">INTERFACE</text>
+<text class="lc-head" x="502" y="339">Transmit via wired USB</text>
+<text class="lc-body" x="502" y="362">Carry digital input to host.</text>
+<path d="M488 334 H454" fill="none" stroke="#486780" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#signal)"/>
+<text class="lc-head" x="188" y="330">Host receives commands</text>
+<text class="lc-body" x="188" y="351">Digital direction and action state</text>
+<path d="M1064 226 H1080 V408 H1065" fill="none" stroke="#11665f" stroke-width="3.6" marker-end="url(#mechanical)"/>
+<path d="M921 369 V394" fill="none" stroke="#a6531c" stroke-width="3.6" marker-end="url(#electrical)"/>
+<rect x="725" y="396" width="338" height="31" rx="7" fill="#faf4e9" stroke="#c69c78" stroke-width="1"/>
+<text class="lc-body" x="741" y="417">Dissipate heat, sound &amp; vibration</text>
+<path d="M26 440 H1072" fill="none" stroke="#c5d1d1" stroke-width="1"/>
+<text class="lc-tag" x="26" y="465">Flow key</text>
+<path d="M115 460 h34" fill="none" stroke="#1d2326" stroke-width="2" marker-end="url(#material)"/>
+<text class="lc-key" x="158" y="465">Material · hand / finger</text>
+<path d="M375 460 h34" fill="none" stroke="#11665f" stroke-width="3.6" marker-end="url(#mechanical)"/>
+<text class="lc-key" x="418" y="465">Mechanical energy</text>
+<path d="M625 460 h34" fill="none" stroke="#a6531c" stroke-width="3.6" marker-end="url(#electrical)"/>
+<text class="lc-key" x="668" y="465">Electrical energy</text>
+<path d="M870 460 h34" fill="none" stroke="#486780" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#signal)"/>
+<text class="lc-key" x="913" y="465">Signal · information</text>
+</svg>
