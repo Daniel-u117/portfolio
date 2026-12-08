@@ -1,5 +1,25 @@
 /* Scoped styles for the ME 392M Leverless Controller portfolio page.
-   All selectors are prefixed with .lc- so Minimal Mistakes global styles stay untouched. */
+   Loaded only on this project page. Global layout widths live in _sass/minimal-mistakes/_variables.scss. */
+
+/* Ensure readable right-hand Table of Contents typography on this page */
+.sidebar__right .toc .nav__title {
+  font-size: 0.95rem;
+  padding: 0.6rem 0.85rem;
+}
+
+.sidebar__right .toc__menu {
+  font-size: 0.86rem;
+}
+
+.sidebar__right .toc__menu a {
+  padding: 0.34rem 0.85rem;
+  line-height: 1.4;
+}
+
+.sidebar__right .toc__menu li ul > li a {
+  font-size: 0.8rem;
+  padding-left: 1.3rem;
+}
 
 .lc-meta-bar {
   display: grid;

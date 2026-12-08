@@ -483,7 +483,7 @@ These sessions shaped three beta decisions. Keep the mapping reversible for User
 The side-by-side Street Fighter 6 combo demonstration below compares resting hand posture, finger reach, and hand repositioning on the 8BitDo baseline versus the works-like prototype:
 
 <div class="lc-video-embed">
-<iframe src="https://www.youtube.com/embed/som7y8gaWuM" title="Street Fighter 6 combo comparison: 8BitDo baseline vs. Leverless Controller works-like prototype" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/Na_JSe_6yZQ?si=tbgYFR7gCLlnha2g" title="Street Fighter 6 combo comparison: 8BitDo baseline vs. Leverless Controller works-like prototype" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
 1. **Reduced right-hand repositioning.** Starting with the right hand resting on the top action row, the 8BitDo requires lifting the palm to reach the bottom row. In the same combo on the fitted prototype, the hand lifts visibly less and travels a shorter distance.
@@ -491,16 +491,16 @@ The side-by-side Street Fighter 6 combo demonstration below compares resting han
 
 ### "Looks-Like" Industrial Design Direction (Planned Future Build)
 
-A physical "looks-like" industrial design prototype has not been fabricated yet and is prioritized as a future work goal (Section 12). The digital concept renders below establish the intended industrial design, material finish, and ergonomic form factor for that upcoming build:
+A physical "looks-like" industrial design prototype has not been fabricated yet and is prioritized as a future work goal (Section 12). The concept renders below adapt my alpha prototype’s exact curved button layout into a finished interchangeable-deck system where each swappable upper deck integrates the **palm rest as one continuous molded or 3D-printed piece**—allowing players to customize keycap sizes, inter-key gaps, and palm-rest height or contour on one shared wired base:
 
 <div class="lc-grid-2">
 <figure class="lc-figure">
-<img src="{{ site.url }}{{ site.baseurl }}/assets/images/leverless/csketch-a-pass3.png" alt="Digital concept render of the graphite enclosure with interchangeable deck">
-<figcaption class="lc-caption"><strong>Target industrial design · enclosure and deck.</strong> A matte dark-graphite shell and rounded player edge frame an interchangeable blue-gray deck with flush quarter-turn fasteners and high-contrast amber auxiliary caps.</figcaption>
+<img src="{{ site.url }}{{ site.baseurl }}/assets/images/leverless/looks-like-interchangeable-decks.jpg" alt="Industrial design concept render showing the assembled wired controller with the alpha curved button layout and two spare one-piece interchangeable decks">
+<figcaption class="lc-caption"><strong>Interchangeable one-piece deck family.</strong> The assembled matte dark-graphite wired base carries a flush slate-blue deck matching the alpha prototype’s curved button layout with an integrated contoured palm rest. Spare one-piece decks behind it illustrate customizable key sizes, inter-key spacing, and flat vs. sculpted palm-rest profiles.</figcaption>
 </figure>
 <figure class="lc-figure">
-<img src="{{ site.url }}{{ site.baseurl }}/assets/images/leverless/csketch-c-pass3.png" alt="Digital concept render of charcoal split palm pads and shims">
-<figcaption class="lc-caption"><strong>Target industrial design · contact surfaces.</strong> Wipe-clean charcoal split palm pads let each hand select its own height and slope via keyed dovetail shims.</figcaption>
+<img src="{{ site.url }}{{ site.baseurl }}/assets/images/leverless/looks-like-palm-profiles.jpg" alt="Exploded three-quarter industrial design render showing the one-piece sculpted deck lifted above the shared wired base alongside flat and high-contour deck profiles">
+<figcaption class="lc-caption"><strong>Shared wired base &amp; integrated palm-rest profiles.</strong> Lifting the one-piece sculpted deck reveals locating pins and a keyed quick-disconnect connector inside the shared base, while the side-by-side decks on the right compare a tall contoured palm rest with compact spacing against a slim flat deck with larger, wider-spaced keys.</figcaption>
 </figure>
 </div>
 
@@ -558,7 +558,7 @@ The estimated parts cost leaves $5 within the $100 student budget.
 
 ### Physical "Looks-Like" Industrial Design Prototype
 
-Fabricate a dedicated physical "looks-like" industrial design prototype to pair with the beta hardware build. Model and finish an opaque matte dark-graphite enclosure with a ≥3 mm rounded player edge, flush quarter-turn deck fasteners, high-contrast auxiliary keycaps, and wipe-clean charcoal split palm pads—translating the digital CMF target in Section 10 into a tactile, tournament-presentable housing while validating visual appeal and contact-surface comfort alongside players.
+Fabricate a dedicated physical "looks-like" industrial design prototype to pair with the beta hardware build. Model and finish an opaque matte dark-graphite shared base paired with swappable, single-piece 3D-printed decks that integrate the sculpted palm rest seamlessly with the button plate (≥3 mm rounded front contact edge, flush corner fasteners, and customizable key sizes, inter-key gaps, and palm-rest heights/shapes)—translating the digital industrial design direction in Section 10 into a tactile, tournament-presentable housing while validating visual appeal and contact-surface comfort alongside players.
 
 ### Multi-Hand-Size Fit Study
 

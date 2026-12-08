@@ -9,7 +9,7 @@ sort_order: reverse
 entries_layout: grid
 classes: wide
 ---
-Hello! My name is Daniel. I hold a Bachelor of Science degree in Physics from the University of California, Santa Barbara, where I had a concentration in Mechanical Engineering and Robotics. My physics background gives me a solid theoretical basis and honed my logical analysis skill, while my experience in robotics research, mechanical design, and material testing made me capable of handling practical problems effectively. In my recent employment at Apple, I focused on inspecting nanomechanical properties of materials through nanoindentation testing. I also have proficiency in programming languages including Python and C++, and am skilled in CAD modeling. Currently, I am on the lookout for full-time opportunities in robotics and hardware testing, and I am more than excited to explore other fields that align with my skills and interests. 
+Hello! My name is Chuyang (Daniel) Chen. I am a Mechanical Engineering master’s student at The University of Texas at Austin with experience in experimental robotics, instrumented test systems, hardware validation, and additive manufacturing. My research interests include robotic FDM print recovery, repair tooling, and experimental methods for reliable cooperative manufacturing. Previously, I earned my B.S. in Physics (with a concentration in Mechanical Engineering) from UC Santa Barbara and worked on drone propulsion testing at Wing, optical inspection test platforms at We Plus Plus, nanomechanical testing at Apple, AR hardware at Omni Astrobiotics, and burrowing soft robots in the Hawkes Lab.
 
 <!-- ## Professional Experience
 

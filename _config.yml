@@ -59,13 +59,13 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Daniel Chen"
+  name   : "Chuyang (Daniel) Chen"
   avatar : "/assets/images/bio-photo.jpg"
   bio    : |
-    B.S. graduate in Physics at UCSB, concentrate in Mechanical Engineering and Robotics.
-    Skilled in robotics research, automated testing, and mechanical design.
+    M.S. student in Mechanical Engineering at UT Austin.
+    Experience in experimental robotics, instrumented test systems, hardware validation, and additive manufacturing.
   links:
-    - label: "Sunnyvale, CA"
+    - label: "Austin, TX"
       icon: "fas fa-fw fa-map-marker-alt"
       url: ""
     # - label: "GitHub"
@@ -74,6 +74,9 @@ author:
     - label: "Email"
       icon: "fa fa-fw fa-envelope"
       url: "mailto:daniel.chenchuyang@gmail.com"
+    - label: "UT Email"
+      icon: "fa fa-fw fa-envelope"
+      url: "mailto:cc79562@my.utexas.edu"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/daniel-chen-u117/"
